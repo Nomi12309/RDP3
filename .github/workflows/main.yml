@@ -177,4 +177,3 @@ jobs:
           Write-Host "6 hours completed - RDP session ended" -ForegroundColor Yellow
           Write-Host ""
 
-16
